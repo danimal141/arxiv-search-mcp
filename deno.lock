@@ -7,7 +7,7 @@
     "npm:@types/node@*": "22.5.4",
     "npm:dom-parser@*": "1.1.5",
     "npm:fast-xml-parser@^5.12.1": "5.12.1",
-    "npm:fastmcp@^4.28.4": "4.30.0_openapi-types@12.1.3",
+    "npm:fastmcp@^4.30.3": "4.30.10_openapi-types@12.1.3",
     "npm:zod@^4.6.7": "4.6.7"
   },
   "jsr": {
@@ -248,8 +248,8 @@
         "vary"
       ]
     },
-    "cross-spawn@7.0.6": {
-      "integrity": "sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==",
+    "cross-spawn@7.1.2": {
+      "integrity": "sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==",
       "dependencies": [
         "path-key@3.1.1",
         "shebang-command",
@@ -398,8 +398,8 @@
       ],
       "bin": true
     },
-    "fastmcp@4.30.0_openapi-types@12.1.3": {
-      "integrity": "sha512-I5hwiGOGR1rZj7m2r4eI62BmPMuFhjZczTQ7edO7xTqYXcOZROobXCiYecyoIE8A5FBOsYjagaqkDG+mayUqmQ==",
+    "fastmcp@4.30.10_openapi-types@12.1.3": {
+      "integrity": "sha512-uKapzvHdP8D0WsG+wPnXhBd+r6VQ3VHH/DXXXrzcI60Eec8ZIcTYdXA+b62pSgSLJM5xYikT9uUvOVWG9FFNWw==",
       "dependencies": [
         "@apidevtools/swagger-parser",
         "@modelcontextprotocol/sdk",
@@ -555,8 +555,8 @@
     "isexe@2.0.0": {
       "integrity": "sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw=="
     },
-    "jose@6.2.18": {
-      "integrity": "sha512-doV4thUwgkrycJH4yLeqwTGIIZphHl+pk7CPReuMIhYhncmgzdko85MaCG4YQFTxqMFr1/oEH32tZuKKovcDEg=="
+    "jose@6.2.19": {
+      "integrity": "sha512-NnThKzdK4dJTUQOBoMB0bF3Xmw4EtbFTo4xzeLaoBwcuOdBVDQcKB3/86DUTWjVMXkZOdaqZVo2OU6DllhS+9Q=="
     },
     "js-yaml@5.5.0": {
       "integrity": "sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==",
@@ -574,8 +574,8 @@
     "math-intrinsics@1.1.0": {
       "integrity": "sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g=="
     },
-    "mcp-proxy@6.11.0": {
-      "integrity": "sha512-Vr6gQN+kuVqVFxLwbbni1PRs7wEnfa8JNwFKQmNKQ23LRu1/GQjtC+C7fUO8Efyx3wSm8a3FdLxu56Pw6sIq5g==",
+    "mcp-proxy@6.11.4": {
+      "integrity": "sha512-bFWaeP4F/8Em8CWyO5tLZgdz1pvuk5w83Irs94ENCPKRg+JfkPXEHKrX0VbVxxrf4NsyQvF8teRlvbsFAe3nwQ==",
       "dependencies": [
         "@modelcontextprotocol/client",
         "@modelcontextprotocol/server"
@@ -1016,7 +1016,7 @@
     "dependencies": [
       "jsr:@std/assert@1.0.19",
       "npm:fast-xml-parser@^5.12.1",
-      "npm:fastmcp@^4.28.4",
+      "npm:fastmcp@^4.30.3",
       "npm:zod@^4.6.7"
     ]
   }
