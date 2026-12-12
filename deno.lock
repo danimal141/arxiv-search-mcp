@@ -7,7 +7,7 @@
     "npm:@types/node@*": "22.5.4",
     "npm:dom-parser@*": "1.1.5",
     "npm:fast-xml-parser@^5.12.1": "5.12.1",
-    "npm:fastmcp@^4.28.4": "4.30.0_openapi-types@12.1.3",
+    "npm:fastmcp@^4.30.15": "4.30.23_openapi-types@12.1.3",
     "npm:zod@^4.6.7": "4.6.7"
   },
   "jsr": {
@@ -51,16 +51,17 @@
     "@borewit/text-codec@0.2.3": {
       "integrity": "sha512-49CycTz1aAZmvFcwkeFyhud1HUmRIB5Tabf7ALV+VA4Iu85MTfz2cUwzPagMFAdVBvrWdkCxG67I30tUwwpKsw=="
     },
-    "@hono/node-server@2.1.11_hono@4.13.23": {
+    "@hono/node-server@2.1.11_hono@4.13.24": {
       "integrity": "sha512-KzKz9vl4vvr1vgLHamj+g5uonbrj5NwAdO3yzOS6cd2HjALVeOgTgeZOyAzNxejbkfOOPIcvuf/Tg8l1pEFLog==",
       "dependencies": [
         "hono"
       ]
     },
-    "@modelcontextprotocol/client@2.4.0": {
-      "integrity": "sha512-LgrD2OphHuG12vfKFKz6SOnq7bKHQmhGJIAYdD+MZBn2npHEyry6uD8zvktodtl5CQM85MO0anUyD9JwmUmxww==",
+    "@modelcontextprotocol/client@2.5.0": {
+      "integrity": "sha512-timRBD/kfCcYsLoo8IVonaNJmMx5HHBe74gpdCqShZwykkW9XyhUXbvO6M6Fq1KYrs3bOnJ8VKw36hji8lSscQ==",
       "dependencies": [
         "@modelcontextprotocol/core",
+        "@opentelemetry/api",
         "cross-spawn",
         "eventsource",
         "eventsource-parser",
@@ -69,8 +70,8 @@
         "zod"
       ]
     },
-    "@modelcontextprotocol/core@2.4.0": {
-      "integrity": "sha512-z8QBKqdfXLPzkLQuG4xp8hrVEMm1PZ1IgxMN2sMbJiFiAKOWXnAzogXn2W4aqIBlP1ea6U5yiqVquvUNM1Cj6Q==",
+    "@modelcontextprotocol/core@2.5.0": {
+      "integrity": "sha512-rnEcZtyZm/TLb0jmeeHpq4vRGFqUWjwx/6Jrlp3Bd41xAIDD6V27h8E+551bI6NjRIBybN74dUA5rWdKlKeD4A==",
       "dependencies": [
         "zod"
       ]
@@ -97,15 +98,19 @@
         "zod-to-json-schema"
       ]
     },
-    "@modelcontextprotocol/server@2.4.0": {
-      "integrity": "sha512-rgR9yxSaAJ+bcsi/XroT/S2AfPiIWloXAnrdfYSCms9ivVju0ishu/wW0J21Ho6+ZOR1r7RyeRbjiRuF87ix5Q==",
+    "@modelcontextprotocol/server@2.5.0": {
+      "integrity": "sha512-+dFfxiExDbgLF9rvHgEHbgXUwtl2aGjHNcnPZpnlakm8CSqGj6a47tOJhHAvyk2dwiwZurvtszEtmfrfn3iI5g==",
       "dependencies": [
         "@modelcontextprotocol/core",
+        "@opentelemetry/api",
         "zod"
       ]
     },
     "@nodable/entities@3.1.0": {
       "integrity": "sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ=="
+    },
+    "@opentelemetry/api@1.9.1": {
+      "integrity": "sha512-gLyJlPHPZYdAk1JENA9LeHejZe1Ti77/pTeFm/nMXmQH/HFZlcS/O2XJB+L8fkbrNSqhdtlvjBVjxwUYanNH5Q=="
     },
     "@sec-ant/readable-stream@0.4.1": {
       "integrity": "sha512-831qok9r2t8AlxLko40y2ebgSDhenenCatLVeW/uBtnHPyhHOvG0C7TvfgecV+wHzIm5KUICgzmVpWS+IMEAeg=="
@@ -248,8 +253,8 @@
         "vary"
       ]
     },
-    "cross-spawn@7.0.6": {
-      "integrity": "sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==",
+    "cross-spawn@7.1.2": {
+      "integrity": "sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==",
       "dependencies": [
         "path-key@3.1.1",
         "shebang-command",
@@ -332,8 +337,8 @@
         "yoctocolors"
       ]
     },
-    "express-rate-limit@8.7.5_express@5.3.0": {
-      "integrity": "sha512-wi+v38cx2EqD0JnhE/e74o5tFqKWUOAPFJIgyEiqJ8v2MNpoOAA3kI2hXYOI+YM+HE5yqbdAlVxm2GqOIeYOgA==",
+    "express-rate-limit@8.7.6_express@5.3.0": {
+      "integrity": "sha512-dJhOEVq65pkGdDvM1sw/w8FbZTC+zvbfK53sW/7wXLnIaNw6p9lD9R5jz87T1XAyOKrxU8ICDlibW9VvlZ9p4Q==",
       "dependencies": [
         "debug",
         "express",
@@ -398,8 +403,8 @@
       ],
       "bin": true
     },
-    "fastmcp@4.30.0_openapi-types@12.1.3": {
-      "integrity": "sha512-I5hwiGOGR1rZj7m2r4eI62BmPMuFhjZczTQ7edO7xTqYXcOZROobXCiYecyoIE8A5FBOsYjagaqkDG+mayUqmQ==",
+    "fastmcp@4.30.23_openapi-types@12.1.3": {
+      "integrity": "sha512-GMoohrj7Va4/rnJ9TJLtmRcvienAQMVzbM4U/ube4A/tPeJg+avn2ny2pEkaDqaBZpJmqNM0SjQoqVfKO1fkzA==",
       "dependencies": [
         "@apidevtools/swagger-parser",
         "@modelcontextprotocol/sdk",
@@ -503,8 +508,8 @@
         "function-bind"
       ]
     },
-    "hono@4.13.23": {
-      "integrity": "sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg=="
+    "hono@4.13.24": {
+      "integrity": "sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg=="
     },
     "http-errors@2.0.1": {
       "integrity": "sha512-4FbRdAX+bSdmo4AUFuS0WNiPz8NgFt+r8ThgNWmlrjQjt1Q7ZR9+zTlce2859x4KSXrwIsaeTqDoKQmtP8pLmQ==",
@@ -555,11 +560,11 @@
     "isexe@2.0.0": {
       "integrity": "sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw=="
     },
-    "jose@6.2.18": {
-      "integrity": "sha512-doV4thUwgkrycJH4yLeqwTGIIZphHl+pk7CPReuMIhYhncmgzdko85MaCG4YQFTxqMFr1/oEH32tZuKKovcDEg=="
+    "jose@6.3.1": {
+      "integrity": "sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg=="
     },
-    "js-yaml@5.5.0": {
-      "integrity": "sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==",
+    "js-yaml@5.6.0": {
+      "integrity": "sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==",
       "dependencies": [
         "argparse"
       ],
@@ -574,8 +579,8 @@
     "math-intrinsics@1.1.0": {
       "integrity": "sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g=="
     },
-    "mcp-proxy@6.11.0": {
-      "integrity": "sha512-Vr6gQN+kuVqVFxLwbbni1PRs7wEnfa8JNwFKQmNKQ23LRu1/GQjtC+C7fUO8Efyx3wSm8a3FdLxu56Pw6sIq5g==",
+    "mcp-proxy@6.11.7": {
+      "integrity": "sha512-ttkqbWOef1rcQYbN9KZDCoq8Tl4CggD4JJpvU/vHpaGfrN3f2b5CZrlJCgwUDbm3yK6ep4XlN81t+lF1epQ+4A==",
       "dependencies": [
         "@modelcontextprotocol/client",
         "@modelcontextprotocol/server"
@@ -668,8 +673,8 @@
         "ipaddr.js"
       ]
     },
-    "qs@6.17.1": {
-      "integrity": "sha512-jd3COkaKVgGUW+ZHyEHCG9bH7RoaaiWuMgzsIBjUMVjLAaWGWpoUAVwljVvBHxRu/2qEHnadLGZrkutYUBPQJA==",
+    "qs@6.17.2": {
+      "integrity": "sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw==",
       "dependencies": [
         "es-define-property",
         "side-channel"
@@ -896,8 +901,8 @@
     "yargs-parser@22.0.0": {
       "integrity": "sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw=="
     },
-    "yargs@18.2.0": {
-      "integrity": "sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==",
+    "yargs@18.2.1": {
+      "integrity": "sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==",
       "dependencies": [
         "cliui",
         "escalade",
@@ -1016,7 +1021,7 @@
     "dependencies": [
       "jsr:@std/assert@1.0.19",
       "npm:fast-xml-parser@^5.12.1",
-      "npm:fastmcp@^4.28.4",
+      "npm:fastmcp@^4.30.15",
       "npm:zod@^4.6.7"
     ]
   }
